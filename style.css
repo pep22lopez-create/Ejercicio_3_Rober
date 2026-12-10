@@ -1,0 +1,25 @@
+body{
+    margin: 0;
+}
+.container{
+    display: flex;
+}
+.menu{
+    background-color: brown;
+    height: 100vh;
+    width: 6em;
+    
+}
+.borde{
+    margin-left: 0.8em;
+    display: inline-flex;
+    flex-direction: column;
+    height: 12em;
+    width: 5.2em;
+    justify-content: space-evenly;
+}
+.opciones{
+    border-bottom: solid;
+    
+    
+}
