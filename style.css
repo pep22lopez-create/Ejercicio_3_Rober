@@ -14,7 +14,7 @@ body{
     margin-left: 0.8em;
     display: inline-flex;
     flex-direction: column;
-    height: 12em;
+    height: 12.6em;
     width: 5.2em;
     justify-content: space-evenly;
 }
@@ -25,11 +25,12 @@ body{
 .body{
     display: flex;
     padding-left: 2em;
-    padding-top: 2em;
+    padding-top: 2.2em;
 }
 .caja_text{
-    padding-top: 1.1em;
+    padding-top: 0.9em;
 }
 .caja_url{
-    padding-top: 2.2em;
+    padding-top: 0em;
+    color: black;
 }
