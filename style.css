@@ -18,8 +18,18 @@ body{
     width: 5.2em;
     justify-content: space-evenly;
 }
+
 .opciones{
     border-bottom: solid;
-    
-    
+}
+.body{
+    display: flex;
+    padding-left: 2em;
+    padding-top: 2em;
+}
+.caja_text{
+    padding-top: 1.1em;
+}
+.caja_url{
+    padding-top: 2.2em;
 }
