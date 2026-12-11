@@ -1,0 +1,36 @@
+body{
+    margin: 0;
+}
+.container{
+    display: flex;
+}
+.menu{
+    background-color: brown;
+    height: 100vh;
+    width: 6em;
+    
+}
+.borde{
+    margin-left: 0.8em;
+    display: inline-flex;
+    flex-direction: column;
+    height: 12.6em;
+    width: 5.2em;
+    justify-content: space-evenly;
+}
+
+.opciones{
+    border-bottom: solid;
+}
+.body{
+    display: flex;
+    padding-left: 2em;
+    padding-top: 2.2em;
+}
+.caja_text{
+    padding-top: 0.9em;
+}
+.caja_url{
+    padding-top: 0em;
+    color: black;
+}
